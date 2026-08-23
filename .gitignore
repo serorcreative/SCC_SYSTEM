@@ -1,0 +1,30 @@
+# L0-B — Politique d'exclusion explicite du dépôt de corpus normatif 00_SYSTEM.
+# Ce dépôt versionne UNIQUEMENT le corpus normatif (documents racine, doctrines,
+# ADR, catalogues, readiness, meta_model, graph). Voir NORMATIVE-SNAPSHOT-POLICY.md.
+
+# --- Dépôts imbriqués (référencés par commit dans NESTED-REPOS.md, jamais absorbés) ---
+foundation/
+orchestrator/
+
+# --- Secrets / matériel sensible : JAMAIS versionnés ---
+03_SECRETS/
+04_CERTIFICATES/
+05_KEYS/
+
+# --- Scaffolds d'infrastructure non-normatifs (hors périmètre du snapshot normatif) ---
+00_CONFIGURATION/
+01_ENVIRONMENTS/
+02_SETTINGS/
+06_USERS/
+07_PERMISSIONS/
+08_SERVICES/
+09_DEPLOYMENT/
+10_VERSIONING/
+11_CHANGELOG/
+99_ARCHIVES/
+
+# --- Caches / artefacts système dérivés ---
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store

@@ -1,0 +1,3229 @@
+{
+  "graph": "SCC",
+  "version": "1.0",
+  "generated": "2026-07-06",
+  "chantier": "SCC-GRAPH-001",
+  "source": "catalogues 00_SYSTEM + moteurs (dérivation déterministe, sans invention)",
+  "counts": {
+    "nodes": 197,
+    "edges": 930,
+    "edges_valid": 930,
+    "edges_invalid": 0,
+    "dangling_targets": 0,
+    "orphans": 4
+  },
+  "node_types": {
+    "Capability": 53,
+    "Skill": 42,
+    "Doctrine": 30,
+    "Agent": 20,
+    "Workflow": 20,
+    "Document": 10,
+    "ADR": 8,
+    "Contract": 6,
+    "Engine": 5,
+    "Module": 2,
+    "Runtime": 1
+  },
+  "relation_types": {
+    "governs": 364,
+    "uses": 294,
+    "references": 148,
+    "orchestrates": 60,
+    "implements": 46,
+    "consumes": 5,
+    "depends_on": 5,
+    "produces": 5,
+    "extends": 3
+  },
+  "catalogs": {
+    "capabilities": 53,
+    "skills": 42,
+    "doctrines": 30,
+    "agents": 20,
+    "workflows": 20,
+    "decisions": 8,
+    "contracts": 6,
+    "engines": 5,
+    "meta_model": 5,
+    "readiness": 5,
+    "foundation": 1,
+    "orchestrator": 1,
+    "runtime": 1
+  },
+  "edge_origins": {
+    "documentary": 863,
+    "structural": 67
+  },
+  "orphans": [
+    "meta_model:ENTITIES.md",
+    "meta_model:META_MODEL_EXAMPLES.md",
+    "readiness:SCC_DEPENDENCY_MATRIX.md",
+    "readiness:SCC_READINESS_REPORT.md"
+  ],
+  "invalid_edges": [],
+  "adjacency": {
+    "ADR-0000": {
+      "type": "ADR",
+      "out": [
+        "references→ADR-0001",
+        "references→ADR-0002",
+        "references→ADR-0003",
+        "references→ADR-0004",
+        "references→ADR-0005",
+        "references→ADR-0006",
+        "references→ADR-0007",
+        "references→SCC-DOC-0001",
+        "references→SCC-DOC-0004",
+        "references→SCC-DOC-0008",
+        "references→SCC-DOC-0009",
+        "references→SCC-DOC-0018",
+        "references→SCC-DOC-0019",
+        "references→SCC-DOC-0020"
+      ],
+      "in": [
+        "ADR-0001→references",
+        "ADR-0002→references",
+        "ADR-0003→references",
+        "ADR-0004→references",
+        "ADR-0005→references",
+        "ADR-0006→references",
+        "ADR-0007→references"
+      ]
+    },
+    "ADR-0001": {
+      "type": "ADR",
+      "out": [
+        "references→ADR-0000",
+        "references→ADR-0002",
+        "references→ADR-0003",
+        "references→ADR-0004",
+        "references→SCC-DOC-0002",
+        "references→SCC-DOC-0003",
+        "references→SCC-DOC-0008",
+        "references→SCC-DOC-0010",
+        "references→SCC-DOC-0017",
+        "references→SCC-DOC-0020",
+        "references→SCC-DOC-0025"
+      ],
+      "in": [
+        "ADR-0000→references",
+        "ADR-0002→references",
+        "ADR-0003→references",
+        "ADR-0004→references"
+      ]
+    },
+    "ADR-0002": {
+      "type": "ADR",
+      "out": [
+        "references→ADR-0000",
+        "references→ADR-0001",
+        "references→ADR-0003",
+        "references→SCC-DOC-0001",
+        "references→SCC-DOC-0011",
+        "references→SCC-DOC-0012",
+        "references→SCC-DOC-0020",
+        "references→SCC-DOC-0021",
+        "references→SCC-DOC-0024",
+        "references→SCC-DOC-0028"
+      ],
+      "in": [
+        "ADR-0000→references",
+        "ADR-0001→references",
+        "ADR-0003→references"
+      ]
+    },
+    "ADR-0003": {
+      "type": "ADR",
+      "out": [
+        "references→ADR-0000",
+        "references→ADR-0001",
+        "references→ADR-0002",
+        "references→ADR-0004",
+        "references→ADR-0005",
+        "references→ADR-0007",
+        "references→SCC-DOC-0015",
+        "references→SCC-DOC-0018",
+        "references→SCC-DOC-0021",
+        "references→SCC-DOC-0026",
+        "references→SCC-DOC-0027",
+        "references→SCC-DOC-0029"
+      ],
+      "in": [
+        "ADR-0000→references",
+        "ADR-0001→references",
+        "ADR-0002→references",
+        "ADR-0004→references",
+        "ADR-0005→references",
+        "ADR-0007→references"
+      ]
+    },
+    "ADR-0004": {
+      "type": "ADR",
+      "out": [
+        "references→ADR-0000",
+        "references→ADR-0001",
+        "references→ADR-0003",
+        "references→SCC-DOC-0002",
+        "references→SCC-DOC-0003",
+        "references→SCC-DOC-0005",
+        "references→SCC-DOC-0018"
+      ],
+      "in": [
+        "ADR-0000→references",
+        "ADR-0001→references",
+        "ADR-0003→references"
+      ]
+    },
+    "ADR-0005": {
+      "type": "ADR",
+      "out": [
+        "references→ADR-0000",
+        "references→ADR-0003",
+        "references→ADR-0007",
+        "references→SCC-DOC-0006",
+        "references→SCC-DOC-0007",
+        "references→SCC-DOC-0015",
+        "references→SCC-DOC-0016"
+      ],
+      "in": [
+        "ADR-0000→references",
+        "ADR-0003→references",
+        "ADR-0007→references"
+      ]
+    },
+    "ADR-0006": {
+      "type": "ADR",
+      "out": [
+        "references→ADR-0000",
+        "references→ADR-0007",
+        "references→SCC-DOC-0004",
+        "references→SCC-DOC-0008",
+        "references→SCC-DOC-0016",
+        "references→SCC-DOC-0017",
+        "references→SCC-DOC-0020"
+      ],
+      "in": [
+        "ADR-0000→references",
+        "ADR-0007→references"
+      ]
+    },
+    "ADR-0007": {
+      "type": "ADR",
+      "out": [
+        "references→ADR-0000",
+        "references→ADR-0003",
+        "references→ADR-0005",
+        "references→ADR-0006",
+        "references→SCC-DOC-0009",
+        "references→SCC-DOC-0011",
+        "references→SCC-DOC-0013",
+        "references→SCC-DOC-0014",
+        "references→SCC-DOC-0028",
+        "references→SCC-DOC-0029"
+      ],
+      "in": [
+        "ADR-0000→references",
+        "ADR-0003→references",
+        "ADR-0005→references",
+        "ADR-0006→references"
+      ]
+    },
+    "SCC-AGENT-0001": {
+      "type": "Agent",
+      "out": [
+        "orchestrates→SCC-WF-0004",
+        "orchestrates→SCC-WF-0010",
+        "orchestrates→SCC-WF-0015",
+        "orchestrates→SCC-WF-0018",
+        "uses→SCC-CAP-0053",
+        "uses→SCC-SKILL-0031",
+        "uses→SCC-SKILL-0038",
+        "uses→SCC-SKILL-0039",
+        "uses→SCC-SKILL-0041"
+      ],
+      "in": [
+        "SCC-DOC-0004→governs",
+        "SCC-DOC-0015→governs",
+        "SCC-DOC-0018→governs",
+        "SCC-DOC-0019→governs"
+      ]
+    },
+    "SCC-AGENT-0002": {
+      "type": "Agent",
+      "out": [
+        "orchestrates→SCC-WF-0009",
+        "orchestrates→SCC-WF-0011",
+        "orchestrates→SCC-WF-0012",
+        "orchestrates→SCC-WF-0013",
+        "orchestrates→SCC-WF-0014",
+        "orchestrates→SCC-WF-0020",
+        "uses→SCC-CAP-0053",
+        "uses→SCC-SKILL-0039",
+        "uses→SCC-SKILL-0040",
+        "uses→SCC-SKILL-0041",
+        "uses→SCC-SKILL-0042"
+      ],
+      "in": [
+        "SCC-DOC-0009→governs",
+        "SCC-DOC-0015→governs",
+        "SCC-DOC-0019→governs",
+        "SCC-DOC-0030→governs"
+      ]
+    },
+    "SCC-AGENT-0003": {
+      "type": "Agent",
+      "out": [
+        "orchestrates→SCC-WF-0008",
+        "orchestrates→SCC-WF-0015",
+        "orchestrates→SCC-WF-0018",
+        "uses→SCC-CAP-0041",
+        "uses→SCC-CAP-0046",
+        "uses→SCC-CAP-0047",
+        "uses→SCC-SKILL-0033",
+        "uses→SCC-SKILL-0034",
+        "uses→SCC-SKILL-0036",
+        "uses→SCC-SKILL-0039"
+      ],
+      "in": [
+        "SCC-DOC-0001→governs",
+        "SCC-DOC-0003→governs",
+        "SCC-DOC-0010→governs",
+        "SCC-DOC-0017→governs"
+      ]
+    },
+    "SCC-AGENT-0004": {
+      "type": "Agent",
+      "out": [
+        "orchestrates→SCC-WF-0004",
+        "orchestrates→SCC-WF-0006",
+        "uses→SCC-CAP-0053",
+        "uses→SCC-SKILL-0039",
+        "uses→SCC-SKILL-0042"
+      ],
+      "in": [
+        "SCC-DOC-0004→governs",
+        "SCC-DOC-0015→governs"
+      ]
+    },
+    "SCC-AGENT-0005": {
+      "type": "Agent",
+      "out": [
+        "orchestrates→SCC-WF-0004",
+        "orchestrates→SCC-WF-0009",
+        "orchestrates→SCC-WF-0017",
+        "uses→SCC-CAP-0053",
+        "uses→SCC-SKILL-0031",
+        "uses→SCC-SKILL-0042"
+      ],
+      "in": [
+        "SCC-DOC-0004→governs",
+        "SCC-DOC-0015→governs",
+        "SCC-DOC-0028→governs"
+      ]
+    },
+    "SCC-AGENT-0006": {
+      "type": "Agent",
+      "out": [
+        "orchestrates→SCC-WF-0001",
+        "orchestrates→SCC-WF-0007",
+        "uses→SCC-CAP-0001",
+        "uses→SCC-CAP-0011",
+        "uses→SCC-SKILL-0001",
+        "uses→SCC-SKILL-0002",
+        "uses→SCC-SKILL-0003",
+        "uses→SCC-SKILL-0004",
+        "uses→SCC-SKILL-0005"
+      ],
+      "in": [
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0022→governs",
+        "SCC-DOC-0026→governs"
+      ]
+    },
+    "SCC-AGENT-0007": {
+      "type": "Agent",
+      "out": [
+        "orchestrates→SCC-WF-0001",
+        "uses→SCC-CAP-0012",
+        "uses→SCC-CAP-0013",
+        "uses→SCC-CAP-0014",
+        "uses→SCC-SKILL-0006",
+        "uses→SCC-SKILL-0007",
+        "uses→SCC-SKILL-0008",
+        "uses→SCC-SKILL-0009"
+      ],
+      "in": [
+        "SCC-DOC-0002→governs",
+        "SCC-DOC-0026→governs",
+        "SCC-DOC-0029→governs"
+      ]
+    },
+    "SCC-AGENT-0008": {
+      "type": "Agent",
+      "out": [
+        "orchestrates→SCC-WF-0001",
+        "orchestrates→SCC-WF-0002",
+        "uses→SCC-CAP-0015",
+        "uses→SCC-CAP-0022",
+        "uses→SCC-SKILL-0010",
+        "uses→SCC-SKILL-0015"
+      ],
+      "in": [
+        "SCC-DOC-0006→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0018→governs"
+      ]
+    },
+    "SCC-AGENT-0009": {
+      "type": "Agent",
+      "out": [
+        "orchestrates→SCC-WF-0001",
+        "orchestrates→SCC-WF-0002",
+        "orchestrates→SCC-WF-0003",
+        "uses→SCC-CAP-0023",
+        "uses→SCC-CAP-0029",
+        "uses→SCC-SKILL-0016",
+        "uses→SCC-SKILL-0020"
+      ],
+      "in": [
+        "SCC-DOC-0002→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0018→governs"
+      ]
+    },
+    "SCC-AGENT-0010": {
+      "type": "Agent",
+      "out": [
+        "orchestrates→SCC-WF-0001",
+        "orchestrates→SCC-WF-0002",
+        "orchestrates→SCC-WF-0003",
+        "uses→SCC-CAP-0030",
+        "uses→SCC-CAP-0037",
+        "uses→SCC-SKILL-0021",
+        "uses→SCC-SKILL-0025"
+      ],
+      "in": [
+        "SCC-DOC-0007→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0029→governs"
+      ]
+    },
+    "SCC-AGENT-0011": {
+      "type": "Agent",
+      "out": [
+        "orchestrates→SCC-WF-0004",
+        "orchestrates→SCC-WF-0006",
+        "orchestrates→SCC-WF-0007",
+        "orchestrates→SCC-WF-0008",
+        "orchestrates→SCC-WF-0019",
+        "uses→SCC-CAP-0047",
+        "uses→SCC-CAP-0049",
+        "uses→SCC-SKILL-0032",
+        "uses→SCC-SKILL-0035",
+        "uses→SCC-SKILL-0036",
+        "uses→SCC-SKILL-0038"
+      ],
+      "in": [
+        "SCC-DOC-0004→governs",
+        "SCC-DOC-0020→governs",
+        "SCC-DOC-0026→governs",
+        "SCC-DOC-0028→governs"
+      ]
+    },
+    "SCC-AGENT-0012": {
+      "type": "Agent",
+      "out": [
+        "orchestrates→SCC-WF-0004",
+        "orchestrates→SCC-WF-0016",
+        "orchestrates→SCC-WF-0019",
+        "uses→SCC-CAP-0051",
+        "uses→SCC-CAP-0052",
+        "uses→SCC-SKILL-0029",
+        "uses→SCC-SKILL-0030",
+        "uses→SCC-SKILL-0032"
+      ],
+      "in": [
+        "SCC-DOC-0014→governs",
+        "SCC-DOC-0021→governs",
+        "SCC-DOC-0027→governs"
+      ]
+    },
+    "SCC-AGENT-0013": {
+      "type": "Agent",
+      "out": [
+        "orchestrates→SCC-WF-0004",
+        "orchestrates→SCC-WF-0009",
+        "orchestrates→SCC-WF-0011",
+        "orchestrates→SCC-WF-0014",
+        "uses→SCC-CAP-0052",
+        "uses→SCC-CAP-0053",
+        "uses→SCC-SKILL-0039",
+        "uses→SCC-SKILL-0041",
+        "uses→SCC-SKILL-0042"
+      ],
+      "in": [
+        "SCC-DOC-0013→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0030→governs"
+      ]
+    },
+    "SCC-AGENT-0014": {
+      "type": "Agent",
+      "out": [
+        "orchestrates→SCC-WF-0010",
+        "orchestrates→SCC-WF-0016",
+        "uses→SCC-CAP-0051",
+        "uses→SCC-CAP-0053",
+        "uses→SCC-SKILL-0029",
+        "uses→SCC-SKILL-0031"
+      ],
+      "in": [
+        "SCC-DOC-0004→governs",
+        "SCC-DOC-0010→governs",
+        "SCC-DOC-0018→governs"
+      ]
+    },
+    "SCC-AGENT-0015": {
+      "type": "Agent",
+      "out": [
+        "orchestrates→SCC-WF-0016",
+        "orchestrates→SCC-WF-0017",
+        "uses→SCC-CAP-0051",
+        "uses→SCC-CAP-0052",
+        "uses→SCC-CAP-0053",
+        "uses→SCC-SKILL-0029",
+        "uses→SCC-SKILL-0030",
+        "uses→SCC-SKILL-0031",
+        "uses→SCC-SKILL-0032"
+      ],
+      "in": [
+        "SCC-DOC-0013→governs",
+        "SCC-DOC-0014→governs",
+        "SCC-DOC-0027→governs",
+        "SCC-DOC-0028→governs"
+      ]
+    },
+    "SCC-AGENT-0016": {
+      "type": "Agent",
+      "out": [
+        "orchestrates→SCC-WF-0005",
+        "orchestrates→SCC-WF-0016",
+        "uses→SCC-CAP-0051",
+        "uses→SCC-CAP-0053",
+        "uses→SCC-SKILL-0029",
+        "uses→SCC-SKILL-0031",
+        "uses→SCC-SKILL-0032"
+      ],
+      "in": [
+        "SCC-DOC-0022→governs",
+        "SCC-DOC-0023→governs",
+        "SCC-DOC-0027→governs"
+      ]
+    },
+    "SCC-AGENT-0017": {
+      "type": "Agent",
+      "out": [
+        "orchestrates→SCC-WF-0005",
+        "orchestrates→SCC-WF-0017",
+        "orchestrates→SCC-WF-0018",
+        "uses→SCC-CAP-0052",
+        "uses→SCC-CAP-0053",
+        "uses→SCC-SKILL-0030",
+        "uses→SCC-SKILL-0032",
+        "uses→SCC-SKILL-0038"
+      ],
+      "in": [
+        "SCC-DOC-0008→governs",
+        "SCC-DOC-0017→governs",
+        "SCC-DOC-0027→governs",
+        "SCC-DOC-0028→governs"
+      ]
+    },
+    "SCC-AGENT-0018": {
+      "type": "Agent",
+      "out": [
+        "orchestrates→SCC-WF-0001",
+        "orchestrates→SCC-WF-0002",
+        "orchestrates→SCC-WF-0003",
+        "uses→SCC-CAP-0038",
+        "uses→SCC-CAP-0039",
+        "uses→SCC-CAP-0040",
+        "uses→SCC-SKILL-0026",
+        "uses→SCC-SKILL-0027",
+        "uses→SCC-SKILL-0028"
+      ],
+      "in": [
+        "SCC-DOC-0002→governs",
+        "SCC-DOC-0003→governs",
+        "SCC-DOC-0027→governs",
+        "SCC-DOC-0028→governs"
+      ]
+    },
+    "SCC-AGENT-0019": {
+      "type": "Agent",
+      "out": [
+        "orchestrates→SCC-WF-0002",
+        "orchestrates→SCC-WF-0003",
+        "uses→SCC-CAP-0029",
+        "uses→SCC-CAP-0032",
+        "uses→SCC-CAP-0049",
+        "uses→SCC-SKILL-0020",
+        "uses→SCC-SKILL-0021",
+        "uses→SCC-SKILL-0034"
+      ],
+      "in": [
+        "SCC-DOC-0002→governs",
+        "SCC-DOC-0007→governs",
+        "SCC-DOC-0017→governs",
+        "SCC-DOC-0023→governs"
+      ]
+    },
+    "SCC-AGENT-0020": {
+      "type": "Agent",
+      "out": [],
+      "in": [
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0018→governs",
+        "SCC-DOC-0023→governs",
+        "SCC-DOC-0029→governs"
+      ]
+    },
+    "SCC-CAP-0001": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:INGESTION→implements",
+        "SCC-AGENT-0006→uses",
+        "SCC-DOC-0018→governs",
+        "SCC-DOC-0022→governs",
+        "SCC-DOC-0026→governs",
+        "SCC-SKILL-0001→uses",
+        "SCC-SKILL-0002→uses",
+        "SCC-WF-0007→uses"
+      ]
+    },
+    "SCC-CAP-0002": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:INGESTION→implements",
+        "SCC-DOC-0014→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-SKILL-0001→uses",
+        "SCC-SKILL-0003→uses",
+        "SCC-SKILL-0005→uses"
+      ]
+    },
+    "SCC-CAP-0003": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:INGESTION→implements",
+        "SCC-DOC-0006→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0030→governs",
+        "SCC-SKILL-0001→uses",
+        "SCC-SKILL-0005→uses"
+      ]
+    },
+    "SCC-CAP-0004": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:INGESTION→implements",
+        "SCC-DOC-0020→governs",
+        "SCC-DOC-0023→governs",
+        "SCC-SKILL-0003→uses"
+      ]
+    },
+    "SCC-CAP-0005": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:INGESTION→implements",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0030→governs"
+      ]
+    },
+    "SCC-CAP-0006": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:INGESTION→implements",
+        "SCC-DOC-0026→governs",
+        "SCC-DOC-0029→governs",
+        "SCC-DOC-0030→governs",
+        "SCC-SKILL-0001→uses",
+        "SCC-SKILL-0005→uses"
+      ]
+    },
+    "SCC-CAP-0007": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:INGESTION→implements",
+        "SCC-DOC-0021→governs",
+        "SCC-DOC-0025→governs",
+        "SCC-SKILL-0001→uses"
+      ]
+    },
+    "SCC-CAP-0008": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:INGESTION→implements",
+        "SCC-DOC-0004→governs",
+        "SCC-DOC-0026→governs",
+        "SCC-SKILL-0004→uses"
+      ]
+    },
+    "SCC-CAP-0009": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:INGESTION→implements",
+        "SCC-DOC-0026→governs",
+        "SCC-SKILL-0001→uses"
+      ]
+    },
+    "SCC-CAP-0010": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:INGESTION→implements",
+        "SCC-DOC-0026→governs",
+        "SCC-DOC-0029→governs",
+        "SCC-SKILL-0001→uses"
+      ]
+    },
+    "SCC-CAP-0011": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:INGESTION→implements",
+        "SCC-AGENT-0006→uses",
+        "SCC-DOC-0002→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-SKILL-0001→uses",
+        "SCC-SKILL-0005→uses"
+      ]
+    },
+    "SCC-CAP-0012": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:EXTRACTION→implements",
+        "SCC-AGENT-0007→uses",
+        "SCC-DOC-0002→governs",
+        "SCC-DOC-0026→governs",
+        "SCC-DOC-0029→governs",
+        "SCC-SKILL-0006→uses",
+        "SCC-SKILL-0007→uses"
+      ]
+    },
+    "SCC-CAP-0013": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:EXTRACTION→implements",
+        "SCC-AGENT-0007→uses",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0021→governs",
+        "SCC-SKILL-0006→uses",
+        "SCC-SKILL-0008→uses"
+      ]
+    },
+    "SCC-CAP-0014": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:EXTRACTION→implements",
+        "ENG:KNOWLEDGE→implements",
+        "ENG:MEMORY→implements",
+        "SCC-AGENT-0007→uses",
+        "SCC-DOC-0005→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-SKILL-0006→uses",
+        "SCC-SKILL-0009→uses",
+        "SCC-SKILL-0012→uses",
+        "SCC-SKILL-0017→uses"
+      ]
+    },
+    "SCC-CAP-0015": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:MEMORY→implements",
+        "SCC-AGENT-0008→uses",
+        "SCC-DOC-0002→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-SKILL-0010→uses"
+      ]
+    },
+    "SCC-CAP-0016": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:MEMORY→implements",
+        "SCC-DOC-0005→governs",
+        "SCC-DOC-0006→governs",
+        "SCC-SKILL-0010→uses",
+        "SCC-SKILL-0012→uses"
+      ]
+    },
+    "SCC-CAP-0017": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:KNOWLEDGE→implements",
+        "ENG:MEMORY→implements",
+        "SCC-DOC-0006→governs",
+        "SCC-DOC-0017→governs",
+        "SCC-SKILL-0013→uses",
+        "SCC-SKILL-0017→uses"
+      ]
+    },
+    "SCC-CAP-0018": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:KNOWLEDGE→implements",
+        "ENG:MEMORY→implements",
+        "SCC-DOC-0006→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-SKILL-0010→uses",
+        "SCC-SKILL-0011→uses",
+        "SCC-SKILL-0013→uses",
+        "SCC-SKILL-0014→uses"
+      ]
+    },
+    "SCC-CAP-0019": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:KNOWLEDGE→implements",
+        "ENG:MEMORY→implements",
+        "SCC-DOC-0006→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-SKILL-0010→uses",
+        "SCC-SKILL-0012→uses",
+        "SCC-SKILL-0017→uses"
+      ]
+    },
+    "SCC-CAP-0020": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:MEMORY→implements",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0018→governs",
+        "SCC-SKILL-0011→uses"
+      ]
+    },
+    "SCC-CAP-0021": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:MEMORY→implements",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0018→governs",
+        "SCC-SKILL-0014→uses"
+      ]
+    },
+    "SCC-CAP-0022": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:MEMORY→implements",
+        "SCC-AGENT-0008→uses",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0029→governs",
+        "SCC-SKILL-0015→uses"
+      ]
+    },
+    "SCC-CAP-0023": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:KNOWLEDGE→implements",
+        "SCC-AGENT-0009→uses",
+        "SCC-DOC-0002→governs",
+        "SCC-DOC-0018→governs",
+        "SCC-SKILL-0016→uses"
+      ]
+    },
+    "SCC-CAP-0024": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:KNOWLEDGE→implements",
+        "SCC-DOC-0026→governs",
+        "SCC-DOC-0030→governs",
+        "SCC-SKILL-0016→uses"
+      ]
+    },
+    "SCC-CAP-0025": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:KNOWLEDGE→implements",
+        "SCC-DOC-0005→governs",
+        "SCC-DOC-0006→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-SKILL-0016→uses",
+        "SCC-SKILL-0017→uses"
+      ]
+    },
+    "SCC-CAP-0026": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:KNOWLEDGE→implements",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0018→governs",
+        "SCC-SKILL-0016→uses",
+        "SCC-SKILL-0018→uses"
+      ]
+    },
+    "SCC-CAP-0027": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:KNOWLEDGE→implements",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0029→governs",
+        "SCC-SKILL-0016→uses",
+        "SCC-SKILL-0018→uses"
+      ]
+    },
+    "SCC-CAP-0028": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:KNOWLEDGE→implements",
+        "SCC-DOC-0014→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-SKILL-0019→uses",
+        "SCC-WF-0003→uses"
+      ]
+    },
+    "SCC-CAP-0029": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:KNOWLEDGE→implements",
+        "SCC-AGENT-0009→uses",
+        "SCC-AGENT-0019→uses",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0029→governs",
+        "SCC-SKILL-0020→uses",
+        "SCC-WF-0002→uses"
+      ]
+    },
+    "SCC-CAP-0030": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:REASONING→implements",
+        "SCC-AGENT-0010→uses",
+        "SCC-DOC-0007→governs",
+        "SCC-DOC-0021→governs",
+        "SCC-SKILL-0021→uses",
+        "SCC-SKILL-0022→uses",
+        "SCC-SKILL-0023→uses",
+        "SCC-SKILL-0024→uses",
+        "SCC-SKILL-0025→uses"
+      ]
+    },
+    "SCC-CAP-0031": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:REASONING→implements",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0021→governs",
+        "SCC-DOC-0029→governs",
+        "SCC-SKILL-0022→uses"
+      ]
+    },
+    "SCC-CAP-0032": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:REASONING→implements",
+        "SCC-AGENT-0019→uses",
+        "SCC-DOC-0007→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0029→governs",
+        "SCC-SKILL-0021→uses",
+        "SCC-WF-0002→uses"
+      ]
+    },
+    "SCC-CAP-0033": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:REASONING→implements",
+        "SCC-DOC-0007→governs",
+        "SCC-DOC-0029→governs",
+        "SCC-SKILL-0023→uses",
+        "SCC-WF-0002→uses"
+      ]
+    },
+    "SCC-CAP-0034": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:REASONING→implements",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0029→governs",
+        "SCC-SKILL-0021→uses",
+        "SCC-WF-0002→uses"
+      ]
+    },
+    "SCC-CAP-0035": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:REASONING→implements",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0030→governs",
+        "SCC-SKILL-0024→uses",
+        "SCC-WF-0003→uses"
+      ]
+    },
+    "SCC-CAP-0036": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:REASONING→implements",
+        "SCC-DOC-0014→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-SKILL-0024→uses",
+        "SCC-WF-0003→uses"
+      ]
+    },
+    "SCC-CAP-0037": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:REASONING→implements",
+        "SCC-AGENT-0010→uses",
+        "SCC-DOC-0016→governs",
+        "SCC-SKILL-0025→uses",
+        "SCC-WF-0003→uses"
+      ]
+    },
+    "SCC-CAP-0038": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "SCC-AGENT-0018→uses",
+        "SCC-DOC-0002→governs",
+        "SCC-DOC-0003→governs",
+        "SCC-DOC-0028→governs",
+        "SCC-SKILL-0026→uses",
+        "SCC-SKILL-0028→uses",
+        "SCC-WF-0001→uses"
+      ]
+    },
+    "SCC-CAP-0039": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "SCC-AGENT-0018→uses",
+        "SCC-DOC-0003→governs",
+        "SCC-DOC-0008→governs",
+        "SCC-SKILL-0026→uses",
+        "SCC-WF-0001→uses"
+      ]
+    },
+    "SCC-CAP-0040": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "SCC-AGENT-0018→uses",
+        "SCC-DOC-0021→governs",
+        "SCC-DOC-0022→governs",
+        "SCC-SKILL-0026→uses",
+        "SCC-SKILL-0028→uses"
+      ]
+    },
+    "SCC-CAP-0041": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "SCC-AGENT-0003→uses",
+        "SCC-DOC-0001→governs",
+        "SCC-DOC-0012→governs",
+        "SCC-DOC-0025→governs",
+        "SCC-SKILL-0033→uses",
+        "SCC-SKILL-0035→uses",
+        "SCC-WF-0008→uses"
+      ]
+    },
+    "SCC-CAP-0042": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "SCC-DOC-0012→governs",
+        "SCC-DOC-0021→governs"
+      ]
+    },
+    "SCC-CAP-0043": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "SCC-DOC-0006→governs",
+        "SCC-DOC-0012→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-SKILL-0033→uses"
+      ]
+    },
+    "SCC-CAP-0044": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "SCC-DOC-0012→governs",
+        "SCC-DOC-0018→governs",
+        "SCC-SKILL-0033→uses"
+      ]
+    },
+    "SCC-CAP-0045": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "SCC-DOC-0012→governs",
+        "SCC-DOC-0020→governs",
+        "SCC-DOC-0021→governs",
+        "SCC-SKILL-0035→uses",
+        "SCC-WF-0008→uses"
+      ]
+    },
+    "SCC-CAP-0046": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "SCC-AGENT-0003→uses",
+        "SCC-DOC-0010→governs",
+        "SCC-DOC-0017→governs",
+        "SCC-DOC-0025→governs",
+        "SCC-SKILL-0034→uses",
+        "SCC-WF-0008→uses",
+        "SCC-WF-0018→uses"
+      ]
+    },
+    "SCC-CAP-0047": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "SCC-AGENT-0003→uses",
+        "SCC-AGENT-0011→uses",
+        "SCC-DOC-0011→governs",
+        "SCC-DOC-0024→governs",
+        "SCC-DOC-0026→governs",
+        "SCC-SKILL-0035→uses",
+        "SCC-SKILL-0036→uses",
+        "SCC-SKILL-0037→uses",
+        "SCC-WF-0007→uses",
+        "SCC-WF-0008→uses"
+      ]
+    },
+    "SCC-CAP-0048": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "SCC-DOC-0004→governs",
+        "SCC-DOC-0006→governs",
+        "SCC-DOC-0016→governs"
+      ]
+    },
+    "SCC-CAP-0049": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "SCC-AGENT-0011→uses",
+        "SCC-AGENT-0019→uses",
+        "SCC-DOC-0002→governs",
+        "SCC-DOC-0003→governs",
+        "SCC-DOC-0025→governs",
+        "SCC-SKILL-0027→uses",
+        "SCC-WF-0004→uses",
+        "SCC-WF-0006→uses"
+      ]
+    },
+    "SCC-CAP-0050": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "SCC-DOC-0006→governs",
+        "SCC-DOC-0016→governs"
+      ]
+    },
+    "SCC-CAP-0051": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "ENG:KNOWLEDGE→implements",
+        "ENG:MEMORY→implements",
+        "ENG:REASONING→implements",
+        "SCC-AGENT-0012→uses",
+        "SCC-AGENT-0014→uses",
+        "SCC-AGENT-0015→uses",
+        "SCC-AGENT-0016→uses",
+        "SCC-DOC-0014→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-SKILL-0029→uses",
+        "SCC-SKILL-0031→uses",
+        "SCC-SKILL-0032→uses",
+        "SCC-SKILL-0038→uses",
+        "SCC-WF-0004→uses",
+        "SCC-WF-0005→uses",
+        "SCC-WF-0016→uses",
+        "SCC-WF-0019→uses"
+      ]
+    },
+    "SCC-CAP-0052": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "SCC-AGENT-0012→uses",
+        "SCC-AGENT-0013→uses",
+        "SCC-AGENT-0015→uses",
+        "SCC-AGENT-0017→uses",
+        "SCC-DOC-0013→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-SKILL-0030→uses",
+        "SCC-SKILL-0038→uses",
+        "SCC-WF-0004→uses",
+        "SCC-WF-0006→uses",
+        "SCC-WF-0016→uses",
+        "SCC-WF-0017→uses",
+        "SCC-WF-0019→uses"
+      ]
+    },
+    "SCC-CAP-0053": {
+      "type": "Capability",
+      "out": [],
+      "in": [
+        "SCC-AGENT-0001→uses",
+        "SCC-AGENT-0002→uses",
+        "SCC-AGENT-0004→uses",
+        "SCC-AGENT-0005→uses",
+        "SCC-AGENT-0013→uses",
+        "SCC-AGENT-0014→uses",
+        "SCC-AGENT-0015→uses",
+        "SCC-AGENT-0016→uses",
+        "SCC-AGENT-0017→uses",
+        "SCC-DOC-0009→governs",
+        "SCC-DOC-0015→governs",
+        "SCC-DOC-0019→governs",
+        "SCC-SKILL-0031→uses",
+        "SCC-SKILL-0032→uses",
+        "SCC-SKILL-0038→uses",
+        "SCC-SKILL-0039→uses",
+        "SCC-SKILL-0040→uses",
+        "SCC-SKILL-0041→uses",
+        "SCC-SKILL-0042→uses",
+        "SCC-WF-0004→uses",
+        "SCC-WF-0005→uses",
+        "SCC-WF-0006→uses",
+        "SCC-WF-0009→uses",
+        "SCC-WF-0010→uses",
+        "SCC-WF-0011→uses",
+        "SCC-WF-0012→uses",
+        "SCC-WF-0013→uses",
+        "SCC-WF-0014→uses",
+        "SCC-WF-0015→uses",
+        "SCC-WF-0016→uses",
+        "SCC-WF-0017→uses",
+        "SCC-WF-0018→uses",
+        "SCC-WF-0019→uses",
+        "SCC-WF-0020→uses"
+      ]
+    },
+    "CONTRACT:candidates.jsonl": {
+      "type": "Contract",
+      "out": [],
+      "in": [
+        "ENG:EXTRACTION→produces",
+        "ENG:MEMORY→consumes"
+      ]
+    },
+    "CONTRACT:graph.json": {
+      "type": "Contract",
+      "out": [],
+      "in": [
+        "ENG:KNOWLEDGE→produces",
+        "ENG:REASONING→consumes"
+      ]
+    },
+    "CONTRACT:index.jsonl": {
+      "type": "Contract",
+      "out": [],
+      "in": [
+        "ENG:EXTRACTION→consumes",
+        "ENG:INGESTION→produces"
+      ]
+    },
+    "CONTRACT:knowledge.json": {
+      "type": "Contract",
+      "out": [],
+      "in": [
+        "ENG:KNOWLEDGE→produces",
+        "ENG:REASONING→consumes"
+      ]
+    },
+    "CONTRACT:memory.json": {
+      "type": "Contract",
+      "out": [],
+      "in": [
+        "ENG:KNOWLEDGE→consumes",
+        "ENG:MEMORY→produces"
+      ]
+    },
+    "CONTRACT:scc_object": {
+      "type": "Contract",
+      "out": [],
+      "in": [
+        "ENG:EXTRACTION→depends_on",
+        "ENG:INGESTION→depends_on",
+        "ENG:KNOWLEDGE→depends_on",
+        "ENG:MEMORY→depends_on",
+        "ENG:REASONING→depends_on",
+        "MOD:FOUNDATION→implements"
+      ]
+    },
+    "SCC-DOC-0001": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-AGENT-0003",
+        "governs→SCC-CAP-0041",
+        "governs→SCC-WF-0008"
+      ],
+      "in": [
+        "ADR-0000→references",
+        "ADR-0002→references",
+        "SCC-DOC-0012→references",
+        "meta_model:GRAPH_MODEL.md→references",
+        "meta_model:RELATIONS.md→references"
+      ]
+    },
+    "SCC-DOC-0002": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-AGENT-0007",
+        "governs→SCC-AGENT-0009",
+        "governs→SCC-AGENT-0018",
+        "governs→SCC-AGENT-0019",
+        "governs→SCC-CAP-0011",
+        "governs→SCC-CAP-0012",
+        "governs→SCC-CAP-0015",
+        "governs→SCC-CAP-0023",
+        "governs→SCC-CAP-0038",
+        "governs→SCC-CAP-0049",
+        "governs→SCC-SKILL-0001",
+        "governs→SCC-SKILL-0006",
+        "governs→SCC-SKILL-0010",
+        "governs→SCC-SKILL-0016",
+        "governs→SCC-SKILL-0026",
+        "governs→SCC-SKILL-0027",
+        "governs→SCC-WF-0001",
+        "references→SCC-DOC-0003"
+      ],
+      "in": [
+        "ADR-0001→references",
+        "ADR-0004→references",
+        "SCC-DOC-0003→references",
+        "SCC-DOC-0025→references"
+      ]
+    },
+    "SCC-DOC-0003": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-AGENT-0003",
+        "governs→SCC-AGENT-0018",
+        "governs→SCC-CAP-0038",
+        "governs→SCC-CAP-0039",
+        "governs→SCC-CAP-0049",
+        "governs→SCC-SKILL-0026",
+        "governs→SCC-SKILL-0027",
+        "governs→SCC-WF-0001",
+        "governs→SCC-WF-0010",
+        "references→SCC-DOC-0002",
+        "references→SCC-DOC-0008",
+        "references→SCC-DOC-0012"
+      ],
+      "in": [
+        "ADR-0001→references",
+        "ADR-0004→references",
+        "SCC-DOC-0002→references",
+        "SCC-DOC-0018→references",
+        "meta_model:GRAPH_MODEL.md→references",
+        "meta_model:RELATIONS.md→references"
+      ]
+    },
+    "SCC-DOC-0004": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-AGENT-0001",
+        "governs→SCC-AGENT-0004",
+        "governs→SCC-AGENT-0005",
+        "governs→SCC-AGENT-0011",
+        "governs→SCC-AGENT-0014",
+        "governs→SCC-CAP-0008",
+        "governs→SCC-CAP-0048",
+        "governs→SCC-SKILL-0004",
+        "governs→SCC-SKILL-0007",
+        "governs→SCC-SKILL-0038",
+        "governs→SCC-WF-0004",
+        "governs→SCC-WF-0006",
+        "governs→SCC-WF-0010",
+        "governs→SCC-WF-0013",
+        "governs→SCC-WF-0014"
+      ],
+      "in": [
+        "ADR-0000→references",
+        "ADR-0006→references",
+        "meta_model:META_MODEL.md→references",
+        "meta_model:RELATIONS.md→references"
+      ]
+    },
+    "SCC-DOC-0005": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-CAP-0014",
+        "governs→SCC-CAP-0016",
+        "governs→SCC-CAP-0025",
+        "governs→SCC-SKILL-0009",
+        "governs→SCC-SKILL-0012",
+        "governs→SCC-SKILL-0017",
+        "references→SCC-DOC-0012"
+      ],
+      "in": [
+        "ADR-0004→references",
+        "SCC-DOC-0012→references"
+      ]
+    },
+    "SCC-DOC-0006": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-AGENT-0008",
+        "governs→SCC-CAP-0003",
+        "governs→SCC-CAP-0016",
+        "governs→SCC-CAP-0017",
+        "governs→SCC-CAP-0018",
+        "governs→SCC-CAP-0019",
+        "governs→SCC-CAP-0025",
+        "governs→SCC-CAP-0043",
+        "governs→SCC-CAP-0048",
+        "governs→SCC-CAP-0050",
+        "governs→SCC-SKILL-0010",
+        "governs→SCC-SKILL-0011",
+        "governs→SCC-SKILL-0012",
+        "governs→SCC-SKILL-0013",
+        "governs→SCC-SKILL-0017",
+        "governs→SCC-SKILL-0040",
+        "governs→SCC-WF-0020",
+        "references→SCC-DOC-0016",
+        "references→SCC-DOC-0019"
+      ],
+      "in": [
+        "ADR-0005→references",
+        "SCC-DOC-0016→references",
+        "SCC-DOC-0019→references",
+        "SCC-DOC-0030→references",
+        "meta_model:RELATIONS.md→references"
+      ]
+    },
+    "SCC-DOC-0007": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-AGENT-0010",
+        "governs→SCC-AGENT-0019",
+        "governs→SCC-CAP-0030",
+        "governs→SCC-CAP-0032",
+        "governs→SCC-CAP-0033",
+        "governs→SCC-SKILL-0021",
+        "governs→SCC-SKILL-0023",
+        "governs→SCC-WF-0002",
+        "references→SCC-DOC-0018"
+      ],
+      "in": [
+        "ADR-0005→references",
+        "SCC-DOC-0018→references",
+        "meta_model:GRAPH_MODEL.md→references",
+        "meta_model:RELATIONS.md→references"
+      ]
+    },
+    "SCC-DOC-0008": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-AGENT-0017",
+        "governs→SCC-CAP-0039",
+        "governs→SCC-SKILL-0038",
+        "governs→SCC-WF-0004",
+        "governs→SCC-WF-0005",
+        "references→SCC-DOC-0018"
+      ],
+      "in": [
+        "ADR-0000→references",
+        "ADR-0001→references",
+        "ADR-0006→references",
+        "SCC-DOC-0003→references"
+      ]
+    },
+    "SCC-DOC-0009": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-AGENT-0002",
+        "governs→SCC-CAP-0053",
+        "governs→SCC-SKILL-0039",
+        "governs→SCC-WF-0015",
+        "governs→SCC-WF-0018",
+        "references→SCC-DOC-0019"
+      ],
+      "in": [
+        "ADR-0000→references",
+        "ADR-0007→references",
+        "SCC-DOC-0017→references",
+        "SCC-DOC-0019→references"
+      ]
+    },
+    "SCC-DOC-0010": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-AGENT-0003",
+        "governs→SCC-AGENT-0014",
+        "governs→SCC-CAP-0046",
+        "governs→SCC-SKILL-0034",
+        "governs→SCC-WF-0006",
+        "governs→SCC-WF-0017",
+        "governs→SCC-WF-0018",
+        "references→SCC-DOC-0017"
+      ],
+      "in": [
+        "ADR-0001→references",
+        "SCC-DOC-0011→references",
+        "SCC-DOC-0017→references",
+        "SCC-DOC-0025→references",
+        "meta_model:GRAPH_MODEL.md→references",
+        "meta_model:RELATIONS.md→references",
+        "readiness:SCC_RISKS.md→references"
+      ]
+    },
+    "SCC-DOC-0011": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-CAP-0047",
+        "governs→SCC-SKILL-0033",
+        "governs→SCC-SKILL-0035",
+        "governs→SCC-SKILL-0037",
+        "governs→SCC-SKILL-0040",
+        "governs→SCC-WF-0008",
+        "governs→SCC-WF-0018",
+        "governs→SCC-WF-0020",
+        "references→SCC-DOC-0010"
+      ],
+      "in": [
+        "ADR-0002→references",
+        "ADR-0007→references",
+        "SCC-DOC-0024→references",
+        "SCC-DOC-0028→references"
+      ]
+    },
+    "SCC-DOC-0012": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-CAP-0041",
+        "governs→SCC-CAP-0042",
+        "governs→SCC-CAP-0043",
+        "governs→SCC-CAP-0044",
+        "governs→SCC-CAP-0045",
+        "governs→SCC-SKILL-0035",
+        "governs→SCC-WF-0008",
+        "references→SCC-DOC-0001",
+        "references→SCC-DOC-0005"
+      ],
+      "in": [
+        "ADR-0002→references",
+        "SCC-DOC-0003→references",
+        "SCC-DOC-0005→references"
+      ]
+    },
+    "SCC-DOC-0013": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-AGENT-0013",
+        "governs→SCC-AGENT-0015",
+        "governs→SCC-CAP-0052",
+        "governs→SCC-SKILL-0030",
+        "governs→SCC-SKILL-0031",
+        "governs→SCC-SKILL-0038",
+        "governs→SCC-WF-0004",
+        "governs→SCC-WF-0009",
+        "governs→SCC-WF-0016",
+        "references→SCC-DOC-0014"
+      ],
+      "in": [
+        "ADR-0007→references"
+      ]
+    },
+    "SCC-DOC-0014": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-AGENT-0012",
+        "governs→SCC-AGENT-0015",
+        "governs→SCC-CAP-0002",
+        "governs→SCC-CAP-0028",
+        "governs→SCC-CAP-0036",
+        "governs→SCC-CAP-0051",
+        "governs→SCC-SKILL-0019",
+        "governs→SCC-SKILL-0029",
+        "governs→SCC-SKILL-0031",
+        "governs→SCC-SKILL-0038",
+        "governs→SCC-WF-0003",
+        "governs→SCC-WF-0004",
+        "governs→SCC-WF-0016",
+        "governs→SCC-WF-0019",
+        "references→SCC-DOC-0021"
+      ],
+      "in": [
+        "ADR-0007→references",
+        "SCC-DOC-0013→references",
+        "SCC-DOC-0021→references"
+      ]
+    },
+    "SCC-DOC-0015": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-AGENT-0001",
+        "governs→SCC-AGENT-0002",
+        "governs→SCC-AGENT-0004",
+        "governs→SCC-AGENT-0005",
+        "governs→SCC-CAP-0053",
+        "governs→SCC-SKILL-0031",
+        "governs→SCC-SKILL-0038",
+        "governs→SCC-SKILL-0041",
+        "governs→SCC-SKILL-0042",
+        "governs→SCC-WF-0004",
+        "governs→SCC-WF-0009",
+        "governs→SCC-WF-0010",
+        "governs→SCC-WF-0011",
+        "governs→SCC-WF-0012",
+        "governs→SCC-WF-0014"
+      ],
+      "in": [
+        "ADR-0003→references",
+        "ADR-0005→references",
+        "meta_model:META_MODEL.md→references"
+      ]
+    },
+    "SCC-DOC-0016": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-AGENT-0006",
+        "governs→SCC-AGENT-0008",
+        "governs→SCC-AGENT-0009",
+        "governs→SCC-AGENT-0010",
+        "governs→SCC-AGENT-0013",
+        "governs→SCC-AGENT-0020",
+        "governs→SCC-CAP-0002",
+        "governs→SCC-CAP-0003",
+        "governs→SCC-CAP-0005",
+        "governs→SCC-CAP-0011",
+        "governs→SCC-CAP-0013",
+        "governs→SCC-CAP-0014",
+        "governs→SCC-CAP-0015",
+        "governs→SCC-CAP-0018",
+        "governs→SCC-CAP-0019",
+        "governs→SCC-CAP-0020",
+        "governs→SCC-CAP-0021",
+        "governs→SCC-CAP-0022",
+        "governs→SCC-CAP-0025",
+        "governs→SCC-CAP-0026",
+        "governs→SCC-CAP-0027",
+        "governs→SCC-CAP-0028",
+        "governs→SCC-CAP-0029",
+        "governs→SCC-CAP-0031",
+        "governs→SCC-CAP-0032",
+        "governs→SCC-CAP-0034",
+        "governs→SCC-CAP-0035",
+        "governs→SCC-CAP-0036",
+        "governs→SCC-CAP-0037",
+        "governs→SCC-CAP-0043",
+        "governs→SCC-CAP-0048",
+        "governs→SCC-CAP-0050",
+        "governs→SCC-CAP-0051",
+        "governs→SCC-CAP-0052",
+        "governs→SCC-SKILL-0001",
+        "governs→SCC-SKILL-0002",
+        "governs→SCC-SKILL-0003",
+        "governs→SCC-SKILL-0004",
+        "governs→SCC-SKILL-0005",
+        "governs→SCC-SKILL-0006",
+        "governs→SCC-SKILL-0008",
+        "governs→SCC-SKILL-0009",
+        "governs→SCC-SKILL-0010",
+        "governs→SCC-SKILL-0011",
+        "governs→SCC-SKILL-0014",
+        "governs→SCC-SKILL-0015",
+        "governs→SCC-SKILL-0016",
+        "governs→SCC-SKILL-0017",
+        "governs→SCC-SKILL-0018",
+        "governs→SCC-SKILL-0019",
+        "governs→SCC-SKILL-0020",
+        "governs→SCC-SKILL-0021",
+        "governs→SCC-SKILL-0022",
+        "governs→SCC-SKILL-0024",
+        "governs→SCC-SKILL-0025",
+        "governs→SCC-SKILL-0029",
+        "governs→SCC-SKILL-0030",
+        "governs→SCC-SKILL-0042",
+        "governs→SCC-WF-0001",
+        "governs→SCC-WF-0002",
+        "governs→SCC-WF-0003",
+        "governs→SCC-WF-0012",
+        "governs→SCC-WF-0013",
+        "governs→SCC-WF-0014",
+        "references→SCC-DOC-0006",
+        "references→SCC-DOC-0017"
+      ],
+      "in": [
+        "ADR-0005→references",
+        "ADR-0006→references",
+        "SCC-DOC-0006→references",
+        "SCC-DOC-0029→references",
+        "meta_model:GRAPH_MODEL.md→references",
+        "meta_model:META_MODEL.md→references",
+        "meta_model:RELATIONS.md→references"
+      ]
+    },
+    "SCC-DOC-0017": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-AGENT-0003",
+        "governs→SCC-AGENT-0017",
+        "governs→SCC-AGENT-0019",
+        "governs→SCC-CAP-0017",
+        "governs→SCC-CAP-0046",
+        "governs→SCC-SKILL-0013",
+        "governs→SCC-SKILL-0034",
+        "governs→SCC-WF-0017",
+        "governs→SCC-WF-0018",
+        "references→SCC-DOC-0009",
+        "references→SCC-DOC-0010"
+      ],
+      "in": [
+        "ADR-0001→references",
+        "ADR-0006→references",
+        "SCC-DOC-0010→references",
+        "SCC-DOC-0016→references",
+        "readiness:SCC_RISKS.md→references"
+      ]
+    },
+    "SCC-DOC-0018": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-AGENT-0001",
+        "governs→SCC-AGENT-0008",
+        "governs→SCC-AGENT-0009",
+        "governs→SCC-AGENT-0014",
+        "governs→SCC-AGENT-0020",
+        "governs→SCC-CAP-0001",
+        "governs→SCC-CAP-0020",
+        "governs→SCC-CAP-0021",
+        "governs→SCC-CAP-0023",
+        "governs→SCC-CAP-0026",
+        "governs→SCC-CAP-0044",
+        "governs→SCC-SKILL-0002",
+        "governs→SCC-SKILL-0011",
+        "governs→SCC-SKILL-0014",
+        "governs→SCC-SKILL-0016",
+        "governs→SCC-WF-0007",
+        "governs→SCC-WF-0010",
+        "references→SCC-DOC-0003",
+        "references→SCC-DOC-0007"
+      ],
+      "in": [
+        "ADR-0000→references",
+        "ADR-0003→references",
+        "ADR-0004→references",
+        "SCC-DOC-0007→references",
+        "SCC-DOC-0008→references"
+      ]
+    },
+    "SCC-DOC-0019": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-AGENT-0001",
+        "governs→SCC-AGENT-0002",
+        "governs→SCC-CAP-0053",
+        "governs→SCC-SKILL-0039",
+        "governs→SCC-SKILL-0041",
+        "governs→SCC-WF-0011",
+        "governs→SCC-WF-0015",
+        "governs→SCC-WF-0020",
+        "references→SCC-DOC-0006",
+        "references→SCC-DOC-0009"
+      ],
+      "in": [
+        "ADR-0000→references",
+        "SCC-DOC-0006→references",
+        "SCC-DOC-0009→references",
+        "meta_model:META_MODEL.md→references"
+      ]
+    },
+    "SCC-DOC-0020": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-AGENT-0011",
+        "governs→SCC-CAP-0004",
+        "governs→SCC-CAP-0045",
+        "governs→SCC-SKILL-0003",
+        "references→SCC-DOC-0026",
+        "references→SCC-DOC-0029"
+      ],
+      "in": [
+        "ADR-0000→references",
+        "ADR-0001→references",
+        "ADR-0002→references",
+        "ADR-0006→references",
+        "SCC-DOC-0029→references"
+      ]
+    },
+    "SCC-DOC-0021": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-AGENT-0012",
+        "governs→SCC-CAP-0007",
+        "governs→SCC-CAP-0013",
+        "governs→SCC-CAP-0030",
+        "governs→SCC-CAP-0031",
+        "governs→SCC-CAP-0040",
+        "governs→SCC-CAP-0042",
+        "governs→SCC-CAP-0045",
+        "governs→SCC-SKILL-0008",
+        "governs→SCC-SKILL-0022",
+        "references→SCC-DOC-0014"
+      ],
+      "in": [
+        "ADR-0002→references",
+        "ADR-0003→references",
+        "SCC-DOC-0014→references",
+        "SCC-DOC-0022→references"
+      ]
+    },
+    "SCC-DOC-0022": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-AGENT-0006",
+        "governs→SCC-AGENT-0016",
+        "governs→SCC-CAP-0001",
+        "governs→SCC-CAP-0040",
+        "governs→SCC-SKILL-0001",
+        "governs→SCC-SKILL-0002",
+        "governs→SCC-SKILL-0028",
+        "governs→SCC-SKILL-0032",
+        "governs→SCC-WF-0007",
+        "references→SCC-DOC-0021",
+        "references→SCC-DOC-0023"
+      ],
+      "in": [
+        "SCC-DOC-0023→references"
+      ]
+    },
+    "SCC-DOC-0023": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-AGENT-0016",
+        "governs→SCC-AGENT-0019",
+        "governs→SCC-AGENT-0020",
+        "governs→SCC-CAP-0004",
+        "governs→SCC-SKILL-0003",
+        "governs→SCC-SKILL-0032",
+        "governs→SCC-WF-0005",
+        "governs→SCC-WF-0016",
+        "references→SCC-DOC-0022"
+      ],
+      "in": [
+        "SCC-DOC-0022→references",
+        "SCC-DOC-0027→references",
+        "meta_model:RELATIONS.md→references"
+      ]
+    },
+    "SCC-DOC-0024": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-CAP-0047",
+        "governs→SCC-SKILL-0036",
+        "governs→SCC-SKILL-0037",
+        "references→SCC-DOC-0011"
+      ],
+      "in": [
+        "ADR-0002→references",
+        "SCC-DOC-0026→references"
+      ]
+    },
+    "SCC-DOC-0025": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-CAP-0007",
+        "governs→SCC-CAP-0041",
+        "governs→SCC-CAP-0046",
+        "governs→SCC-CAP-0049",
+        "governs→SCC-SKILL-0027",
+        "governs→SCC-SKILL-0033",
+        "governs→SCC-SKILL-0034",
+        "references→SCC-DOC-0002",
+        "references→SCC-DOC-0010"
+      ],
+      "in": [
+        "ADR-0001→references"
+      ]
+    },
+    "SCC-DOC-0026": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-AGENT-0006",
+        "governs→SCC-AGENT-0007",
+        "governs→SCC-AGENT-0011",
+        "governs→SCC-CAP-0001",
+        "governs→SCC-CAP-0006",
+        "governs→SCC-CAP-0008",
+        "governs→SCC-CAP-0009",
+        "governs→SCC-CAP-0010",
+        "governs→SCC-CAP-0012",
+        "governs→SCC-CAP-0024",
+        "governs→SCC-CAP-0047",
+        "governs→SCC-SKILL-0004",
+        "governs→SCC-SKILL-0006",
+        "governs→SCC-SKILL-0007",
+        "governs→SCC-SKILL-0036",
+        "governs→SCC-WF-0007",
+        "references→SCC-DOC-0024",
+        "references→SCC-DOC-0029"
+      ],
+      "in": [
+        "ADR-0003→references",
+        "SCC-DOC-0020→references",
+        "SCC-DOC-0029→references"
+      ]
+    },
+    "SCC-DOC-0027": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-AGENT-0012",
+        "governs→SCC-AGENT-0015",
+        "governs→SCC-AGENT-0016",
+        "governs→SCC-AGENT-0017",
+        "governs→SCC-AGENT-0018",
+        "governs→SCC-SKILL-0028",
+        "governs→SCC-SKILL-0032",
+        "governs→SCC-WF-0005",
+        "governs→SCC-WF-0016",
+        "references→SCC-DOC-0023"
+      ],
+      "in": [
+        "ADR-0003→references"
+      ]
+    },
+    "SCC-DOC-0028": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-AGENT-0005",
+        "governs→SCC-AGENT-0011",
+        "governs→SCC-AGENT-0015",
+        "governs→SCC-AGENT-0017",
+        "governs→SCC-AGENT-0018",
+        "governs→SCC-CAP-0038",
+        "governs→SCC-SKILL-0026",
+        "governs→SCC-SKILL-0028",
+        "governs→SCC-SKILL-0033",
+        "governs→SCC-SKILL-0035",
+        "governs→SCC-WF-0001",
+        "governs→SCC-WF-0006",
+        "governs→SCC-WF-0008",
+        "governs→SCC-WF-0017",
+        "governs→SCC-WF-0019",
+        "references→SCC-DOC-0011",
+        "references→SCC-DOC-0030"
+      ],
+      "in": [
+        "ADR-0002→references",
+        "ADR-0007→references",
+        "SCC-DOC-0030→references"
+      ]
+    },
+    "SCC-DOC-0029": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-AGENT-0007",
+        "governs→SCC-AGENT-0010",
+        "governs→SCC-AGENT-0020",
+        "governs→SCC-CAP-0006",
+        "governs→SCC-CAP-0010",
+        "governs→SCC-CAP-0012",
+        "governs→SCC-CAP-0022",
+        "governs→SCC-CAP-0027",
+        "governs→SCC-CAP-0029",
+        "governs→SCC-CAP-0031",
+        "governs→SCC-CAP-0032",
+        "governs→SCC-CAP-0033",
+        "governs→SCC-CAP-0034",
+        "governs→SCC-SKILL-0005",
+        "governs→SCC-SKILL-0015",
+        "governs→SCC-SKILL-0018",
+        "governs→SCC-SKILL-0020",
+        "governs→SCC-SKILL-0021",
+        "governs→SCC-SKILL-0022",
+        "governs→SCC-SKILL-0023",
+        "governs→SCC-WF-0002",
+        "references→SCC-DOC-0016",
+        "references→SCC-DOC-0020",
+        "references→SCC-DOC-0026"
+      ],
+      "in": [
+        "ADR-0003→references",
+        "ADR-0007→references",
+        "SCC-DOC-0020→references",
+        "SCC-DOC-0026→references"
+      ]
+    },
+    "SCC-DOC-0030": {
+      "type": "Doctrine",
+      "out": [
+        "governs→SCC-AGENT-0002",
+        "governs→SCC-AGENT-0013",
+        "governs→SCC-CAP-0003",
+        "governs→SCC-CAP-0005",
+        "governs→SCC-CAP-0006",
+        "governs→SCC-CAP-0024",
+        "governs→SCC-CAP-0035",
+        "governs→SCC-SKILL-0005",
+        "governs→SCC-SKILL-0024",
+        "governs→SCC-SKILL-0040",
+        "governs→SCC-SKILL-0041",
+        "governs→SCC-SKILL-0042",
+        "governs→SCC-WF-0003",
+        "governs→SCC-WF-0009",
+        "governs→SCC-WF-0011",
+        "governs→SCC-WF-0012",
+        "governs→SCC-WF-0013",
+        "governs→SCC-WF-0019",
+        "governs→SCC-WF-0020",
+        "references→SCC-DOC-0006",
+        "references→SCC-DOC-0028"
+      ],
+      "in": [
+        "SCC-DOC-0028→references",
+        "meta_model:RELATIONS.md→references"
+      ]
+    },
+    "meta_model:ENTITIES.md": {
+      "type": "Document",
+      "out": [],
+      "in": []
+    },
+    "meta_model:GRAPH_MODEL.md": {
+      "type": "Document",
+      "out": [
+        "references→SCC-DOC-0001",
+        "references→SCC-DOC-0003",
+        "references→SCC-DOC-0007",
+        "references→SCC-DOC-0010",
+        "references→SCC-DOC-0016"
+      ],
+      "in": []
+    },
+    "meta_model:META_MODEL.md": {
+      "type": "Document",
+      "out": [
+        "references→SCC-DOC-0004",
+        "references→SCC-DOC-0015",
+        "references→SCC-DOC-0016",
+        "references→SCC-DOC-0019"
+      ],
+      "in": []
+    },
+    "meta_model:META_MODEL_EXAMPLES.md": {
+      "type": "Document",
+      "out": [],
+      "in": []
+    },
+    "meta_model:RELATIONS.md": {
+      "type": "Document",
+      "out": [
+        "references→SCC-DOC-0001",
+        "references→SCC-DOC-0003",
+        "references→SCC-DOC-0004",
+        "references→SCC-DOC-0006",
+        "references→SCC-DOC-0007",
+        "references→SCC-DOC-0010",
+        "references→SCC-DOC-0016",
+        "references→SCC-DOC-0023",
+        "references→SCC-DOC-0030",
+        "references→SCC-WF-0004"
+      ],
+      "in": []
+    },
+    "readiness:SCC_DEPENDENCY_MATRIX.md": {
+      "type": "Document",
+      "out": [],
+      "in": []
+    },
+    "readiness:SCC_GAP_ANALYSIS.md": {
+      "type": "Document",
+      "out": [
+        "references→SCC-SKILL-0010",
+        "references→SCC-SKILL-0015"
+      ],
+      "in": []
+    },
+    "readiness:SCC_READINESS_REPORT.md": {
+      "type": "Document",
+      "out": [],
+      "in": []
+    },
+    "readiness:SCC_RISKS.md": {
+      "type": "Document",
+      "out": [
+        "references→SCC-DOC-0010",
+        "references→SCC-DOC-0017",
+        "references→SCC-WF-0008",
+        "references→SCC-WF-0016"
+      ],
+      "in": []
+    },
+    "readiness:SCC_TRACEABILITY_MATRIX.md": {
+      "type": "Document",
+      "out": [
+        "references→SCC-SKILL-0010",
+        "references→SCC-SKILL-0015"
+      ],
+      "in": []
+    },
+    "ENG:EXTRACTION": {
+      "type": "Engine",
+      "out": [
+        "consumes→CONTRACT:index.jsonl",
+        "depends_on→CONTRACT:scc_object",
+        "implements→SCC-CAP-0012",
+        "implements→SCC-CAP-0013",
+        "implements→SCC-CAP-0014",
+        "produces→CONTRACT:candidates.jsonl"
+      ],
+      "in": [
+        "RT:RUNTIME→orchestrates"
+      ]
+    },
+    "ENG:INGESTION": {
+      "type": "Engine",
+      "out": [
+        "depends_on→CONTRACT:scc_object",
+        "implements→SCC-CAP-0001",
+        "implements→SCC-CAP-0002",
+        "implements→SCC-CAP-0003",
+        "implements→SCC-CAP-0004",
+        "implements→SCC-CAP-0005",
+        "implements→SCC-CAP-0006",
+        "implements→SCC-CAP-0007",
+        "implements→SCC-CAP-0008",
+        "implements→SCC-CAP-0009",
+        "implements→SCC-CAP-0010",
+        "implements→SCC-CAP-0011",
+        "produces→CONTRACT:index.jsonl"
+      ],
+      "in": [
+        "RT:RUNTIME→orchestrates"
+      ]
+    },
+    "ENG:KNOWLEDGE": {
+      "type": "Engine",
+      "out": [
+        "consumes→CONTRACT:memory.json",
+        "depends_on→CONTRACT:scc_object",
+        "implements→SCC-CAP-0014",
+        "implements→SCC-CAP-0017",
+        "implements→SCC-CAP-0018",
+        "implements→SCC-CAP-0019",
+        "implements→SCC-CAP-0023",
+        "implements→SCC-CAP-0024",
+        "implements→SCC-CAP-0025",
+        "implements→SCC-CAP-0026",
+        "implements→SCC-CAP-0027",
+        "implements→SCC-CAP-0028",
+        "implements→SCC-CAP-0029",
+        "implements→SCC-CAP-0051",
+        "produces→CONTRACT:graph.json",
+        "produces→CONTRACT:knowledge.json"
+      ],
+      "in": [
+        "RT:RUNTIME→orchestrates"
+      ]
+    },
+    "ENG:MEMORY": {
+      "type": "Engine",
+      "out": [
+        "consumes→CONTRACT:candidates.jsonl",
+        "depends_on→CONTRACT:scc_object",
+        "implements→SCC-CAP-0014",
+        "implements→SCC-CAP-0015",
+        "implements→SCC-CAP-0016",
+        "implements→SCC-CAP-0017",
+        "implements→SCC-CAP-0018",
+        "implements→SCC-CAP-0019",
+        "implements→SCC-CAP-0020",
+        "implements→SCC-CAP-0021",
+        "implements→SCC-CAP-0022",
+        "implements→SCC-CAP-0051",
+        "produces→CONTRACT:memory.json"
+      ],
+      "in": [
+        "RT:RUNTIME→orchestrates"
+      ]
+    },
+    "ENG:REASONING": {
+      "type": "Engine",
+      "out": [
+        "consumes→CONTRACT:graph.json",
+        "consumes→CONTRACT:knowledge.json",
+        "depends_on→CONTRACT:scc_object",
+        "implements→SCC-CAP-0030",
+        "implements→SCC-CAP-0031",
+        "implements→SCC-CAP-0032",
+        "implements→SCC-CAP-0033",
+        "implements→SCC-CAP-0034",
+        "implements→SCC-CAP-0035",
+        "implements→SCC-CAP-0036",
+        "implements→SCC-CAP-0037",
+        "implements→SCC-CAP-0051"
+      ],
+      "in": [
+        "RT:RUNTIME→orchestrates"
+      ]
+    },
+    "MOD:FOUNDATION": {
+      "type": "Module",
+      "out": [
+        "implements→CONTRACT:scc_object"
+      ],
+      "in": []
+    },
+    "MOD:ORCHESTRATOR": {
+      "type": "Module",
+      "out": [],
+      "in": [
+        "RT:RUNTIME→uses"
+      ]
+    },
+    "RT:RUNTIME": {
+      "type": "Runtime",
+      "out": [
+        "orchestrates→ENG:EXTRACTION",
+        "orchestrates→ENG:INGESTION",
+        "orchestrates→ENG:KNOWLEDGE",
+        "orchestrates→ENG:MEMORY",
+        "orchestrates→ENG:REASONING",
+        "uses→MOD:ORCHESTRATOR"
+      ],
+      "in": []
+    },
+    "SCC-SKILL-0001": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0001",
+        "uses→SCC-CAP-0002",
+        "uses→SCC-CAP-0003",
+        "uses→SCC-CAP-0006",
+        "uses→SCC-CAP-0007",
+        "uses→SCC-CAP-0009",
+        "uses→SCC-CAP-0010",
+        "uses→SCC-CAP-0011"
+      ],
+      "in": [
+        "SCC-AGENT-0006→uses",
+        "SCC-DOC-0002→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0022→governs",
+        "SCC-SKILL-0002→extends",
+        "SCC-SKILL-0004→extends",
+        "SCC-WF-0007→uses"
+      ]
+    },
+    "SCC-SKILL-0002": {
+      "type": "Skill",
+      "out": [
+        "extends→SCC-SKILL-0001",
+        "uses→SCC-CAP-0001"
+      ],
+      "in": [
+        "SCC-AGENT-0006→uses",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0018→governs",
+        "SCC-DOC-0022→governs",
+        "SCC-SKILL-0003→extends",
+        "SCC-WF-0001→uses"
+      ]
+    },
+    "SCC-SKILL-0003": {
+      "type": "Skill",
+      "out": [
+        "extends→SCC-SKILL-0002",
+        "uses→SCC-CAP-0002",
+        "uses→SCC-CAP-0004"
+      ],
+      "in": [
+        "SCC-AGENT-0006→uses",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0020→governs",
+        "SCC-DOC-0023→governs"
+      ]
+    },
+    "SCC-SKILL-0004": {
+      "type": "Skill",
+      "out": [
+        "extends→SCC-SKILL-0001",
+        "uses→SCC-CAP-0008"
+      ],
+      "in": [
+        "SCC-AGENT-0006→uses",
+        "SCC-DOC-0004→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0026→governs"
+      ]
+    },
+    "SCC-SKILL-0005": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0002",
+        "uses→SCC-CAP-0003",
+        "uses→SCC-CAP-0006",
+        "uses→SCC-CAP-0011"
+      ],
+      "in": [
+        "SCC-AGENT-0006→uses",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0029→governs",
+        "SCC-DOC-0030→governs"
+      ]
+    },
+    "SCC-SKILL-0006": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0012",
+        "uses→SCC-CAP-0013",
+        "uses→SCC-CAP-0014"
+      ],
+      "in": [
+        "SCC-AGENT-0007→uses",
+        "SCC-DOC-0002→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0026→governs",
+        "SCC-WF-0001→uses"
+      ]
+    },
+    "SCC-SKILL-0007": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0012"
+      ],
+      "in": [
+        "SCC-AGENT-0007→uses",
+        "SCC-DOC-0004→governs",
+        "SCC-DOC-0026→governs"
+      ]
+    },
+    "SCC-SKILL-0008": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0013"
+      ],
+      "in": [
+        "SCC-AGENT-0007→uses",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0021→governs"
+      ]
+    },
+    "SCC-SKILL-0009": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0014"
+      ],
+      "in": [
+        "SCC-AGENT-0007→uses",
+        "SCC-DOC-0005→governs",
+        "SCC-DOC-0016→governs"
+      ]
+    },
+    "SCC-SKILL-0010": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0015",
+        "uses→SCC-CAP-0016",
+        "uses→SCC-CAP-0018",
+        "uses→SCC-CAP-0019"
+      ],
+      "in": [
+        "SCC-AGENT-0008→uses",
+        "SCC-DOC-0002→governs",
+        "SCC-DOC-0006→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-WF-0001→uses",
+        "readiness:SCC_GAP_ANALYSIS.md→references",
+        "readiness:SCC_TRACEABILITY_MATRIX.md→references"
+      ]
+    },
+    "SCC-SKILL-0011": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0018",
+        "uses→SCC-CAP-0020"
+      ],
+      "in": [
+        "SCC-DOC-0006→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0018→governs",
+        "SCC-WF-0001→uses"
+      ]
+    },
+    "SCC-SKILL-0012": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0014",
+        "uses→SCC-CAP-0016",
+        "uses→SCC-CAP-0019"
+      ],
+      "in": [
+        "SCC-DOC-0005→governs",
+        "SCC-DOC-0006→governs"
+      ]
+    },
+    "SCC-SKILL-0013": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0017",
+        "uses→SCC-CAP-0018"
+      ],
+      "in": [
+        "SCC-DOC-0006→governs",
+        "SCC-DOC-0017→governs"
+      ]
+    },
+    "SCC-SKILL-0014": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0018",
+        "uses→SCC-CAP-0021"
+      ],
+      "in": [
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0018→governs"
+      ]
+    },
+    "SCC-SKILL-0015": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0022"
+      ],
+      "in": [
+        "SCC-AGENT-0008→uses",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0029→governs",
+        "readiness:SCC_GAP_ANALYSIS.md→references",
+        "readiness:SCC_TRACEABILITY_MATRIX.md→references"
+      ]
+    },
+    "SCC-SKILL-0016": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0023",
+        "uses→SCC-CAP-0024",
+        "uses→SCC-CAP-0025",
+        "uses→SCC-CAP-0026",
+        "uses→SCC-CAP-0027"
+      ],
+      "in": [
+        "SCC-AGENT-0009→uses",
+        "SCC-DOC-0002→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0018→governs",
+        "SCC-WF-0001→uses"
+      ]
+    },
+    "SCC-SKILL-0017": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0014",
+        "uses→SCC-CAP-0017",
+        "uses→SCC-CAP-0019",
+        "uses→SCC-CAP-0025"
+      ],
+      "in": [
+        "SCC-DOC-0005→governs",
+        "SCC-DOC-0006→governs",
+        "SCC-DOC-0016→governs"
+      ]
+    },
+    "SCC-SKILL-0018": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0026",
+        "uses→SCC-CAP-0027"
+      ],
+      "in": [
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0029→governs"
+      ]
+    },
+    "SCC-SKILL-0019": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0028"
+      ],
+      "in": [
+        "SCC-DOC-0014→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-WF-0003→uses"
+      ]
+    },
+    "SCC-SKILL-0020": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0029"
+      ],
+      "in": [
+        "SCC-AGENT-0009→uses",
+        "SCC-AGENT-0019→uses",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0029→governs",
+        "SCC-WF-0002→uses"
+      ]
+    },
+    "SCC-SKILL-0021": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0030",
+        "uses→SCC-CAP-0032",
+        "uses→SCC-CAP-0034"
+      ],
+      "in": [
+        "SCC-AGENT-0010→uses",
+        "SCC-AGENT-0019→uses",
+        "SCC-DOC-0007→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0029→governs",
+        "SCC-WF-0001→uses",
+        "SCC-WF-0002→uses"
+      ]
+    },
+    "SCC-SKILL-0022": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0030",
+        "uses→SCC-CAP-0031"
+      ],
+      "in": [
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0021→governs",
+        "SCC-DOC-0029→governs"
+      ]
+    },
+    "SCC-SKILL-0023": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0030",
+        "uses→SCC-CAP-0033"
+      ],
+      "in": [
+        "SCC-DOC-0007→governs",
+        "SCC-DOC-0029→governs",
+        "SCC-WF-0002→uses"
+      ]
+    },
+    "SCC-SKILL-0024": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0030",
+        "uses→SCC-CAP-0035",
+        "uses→SCC-CAP-0036"
+      ],
+      "in": [
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0030→governs",
+        "SCC-WF-0003→uses"
+      ]
+    },
+    "SCC-SKILL-0025": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0030",
+        "uses→SCC-CAP-0037"
+      ],
+      "in": [
+        "SCC-AGENT-0010→uses",
+        "SCC-DOC-0016→governs",
+        "SCC-WF-0003→uses"
+      ]
+    },
+    "SCC-SKILL-0026": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0038",
+        "uses→SCC-CAP-0039",
+        "uses→SCC-CAP-0040"
+      ],
+      "in": [
+        "SCC-AGENT-0018→uses",
+        "SCC-DOC-0002→governs",
+        "SCC-DOC-0003→governs",
+        "SCC-DOC-0028→governs",
+        "SCC-WF-0001→uses"
+      ]
+    },
+    "SCC-SKILL-0027": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0049"
+      ],
+      "in": [
+        "SCC-AGENT-0018→uses",
+        "SCC-DOC-0002→governs",
+        "SCC-DOC-0003→governs",
+        "SCC-DOC-0025→governs"
+      ]
+    },
+    "SCC-SKILL-0028": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0038",
+        "uses→SCC-CAP-0040"
+      ],
+      "in": [
+        "SCC-AGENT-0018→uses",
+        "SCC-DOC-0022→governs",
+        "SCC-DOC-0027→governs",
+        "SCC-DOC-0028→governs",
+        "SCC-WF-0001→uses"
+      ]
+    },
+    "SCC-SKILL-0029": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0051"
+      ],
+      "in": [
+        "SCC-AGENT-0012→uses",
+        "SCC-AGENT-0014→uses",
+        "SCC-AGENT-0015→uses",
+        "SCC-AGENT-0016→uses",
+        "SCC-DOC-0014→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-WF-0016→uses",
+        "SCC-WF-0019→uses"
+      ]
+    },
+    "SCC-SKILL-0030": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0052"
+      ],
+      "in": [
+        "SCC-AGENT-0012→uses",
+        "SCC-AGENT-0015→uses",
+        "SCC-AGENT-0017→uses",
+        "SCC-DOC-0013→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-WF-0001→uses",
+        "SCC-WF-0003→uses",
+        "SCC-WF-0016→uses",
+        "SCC-WF-0017→uses"
+      ]
+    },
+    "SCC-SKILL-0031": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0051",
+        "uses→SCC-CAP-0053"
+      ],
+      "in": [
+        "SCC-AGENT-0001→uses",
+        "SCC-AGENT-0005→uses",
+        "SCC-AGENT-0014→uses",
+        "SCC-AGENT-0015→uses",
+        "SCC-AGENT-0016→uses",
+        "SCC-DOC-0013→governs",
+        "SCC-DOC-0014→governs",
+        "SCC-DOC-0015→governs",
+        "SCC-WF-0004→uses",
+        "SCC-WF-0006→uses",
+        "SCC-WF-0007→uses",
+        "SCC-WF-0008→uses",
+        "SCC-WF-0010→uses",
+        "SCC-WF-0016→uses",
+        "SCC-WF-0017→uses",
+        "SCC-WF-0019→uses"
+      ]
+    },
+    "SCC-SKILL-0032": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0051",
+        "uses→SCC-CAP-0053"
+      ],
+      "in": [
+        "SCC-AGENT-0011→uses",
+        "SCC-AGENT-0012→uses",
+        "SCC-AGENT-0015→uses",
+        "SCC-AGENT-0016→uses",
+        "SCC-AGENT-0017→uses",
+        "SCC-DOC-0022→governs",
+        "SCC-DOC-0023→governs",
+        "SCC-DOC-0027→governs",
+        "SCC-WF-0004→uses",
+        "SCC-WF-0005→uses",
+        "SCC-WF-0006→uses",
+        "SCC-WF-0016→uses",
+        "SCC-WF-0019→uses"
+      ]
+    },
+    "SCC-SKILL-0033": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0041",
+        "uses→SCC-CAP-0043",
+        "uses→SCC-CAP-0044"
+      ],
+      "in": [
+        "SCC-AGENT-0003→uses",
+        "SCC-DOC-0011→governs",
+        "SCC-DOC-0025→governs",
+        "SCC-DOC-0028→governs",
+        "SCC-WF-0008→uses"
+      ]
+    },
+    "SCC-SKILL-0034": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0046"
+      ],
+      "in": [
+        "SCC-AGENT-0003→uses",
+        "SCC-AGENT-0019→uses",
+        "SCC-DOC-0010→governs",
+        "SCC-DOC-0017→governs",
+        "SCC-DOC-0025→governs",
+        "SCC-WF-0008→uses",
+        "SCC-WF-0018→uses"
+      ]
+    },
+    "SCC-SKILL-0035": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0041",
+        "uses→SCC-CAP-0045",
+        "uses→SCC-CAP-0047"
+      ],
+      "in": [
+        "SCC-AGENT-0011→uses",
+        "SCC-DOC-0011→governs",
+        "SCC-DOC-0012→governs",
+        "SCC-DOC-0028→governs",
+        "SCC-WF-0008→uses"
+      ]
+    },
+    "SCC-SKILL-0036": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0047"
+      ],
+      "in": [
+        "SCC-AGENT-0003→uses",
+        "SCC-AGENT-0011→uses",
+        "SCC-DOC-0024→governs",
+        "SCC-DOC-0026→governs",
+        "SCC-WF-0007→uses"
+      ]
+    },
+    "SCC-SKILL-0037": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0047"
+      ],
+      "in": [
+        "SCC-DOC-0011→governs",
+        "SCC-DOC-0024→governs",
+        "SCC-WF-0008→uses"
+      ]
+    },
+    "SCC-SKILL-0038": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0051",
+        "uses→SCC-CAP-0052",
+        "uses→SCC-CAP-0053"
+      ],
+      "in": [
+        "SCC-AGENT-0001→uses",
+        "SCC-AGENT-0011→uses",
+        "SCC-AGENT-0017→uses",
+        "SCC-DOC-0004→governs",
+        "SCC-DOC-0008→governs",
+        "SCC-DOC-0013→governs",
+        "SCC-DOC-0014→governs",
+        "SCC-DOC-0015→governs",
+        "SCC-WF-0004→uses",
+        "SCC-WF-0005→uses",
+        "SCC-WF-0006→uses",
+        "SCC-WF-0017→uses",
+        "SCC-WF-0018→uses",
+        "SCC-WF-0019→uses"
+      ]
+    },
+    "SCC-SKILL-0039": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0053"
+      ],
+      "in": [
+        "SCC-AGENT-0001→uses",
+        "SCC-AGENT-0002→uses",
+        "SCC-AGENT-0003→uses",
+        "SCC-AGENT-0004→uses",
+        "SCC-AGENT-0013→uses",
+        "SCC-DOC-0009→governs",
+        "SCC-DOC-0019→governs",
+        "SCC-WF-0004→uses",
+        "SCC-WF-0006→uses",
+        "SCC-WF-0009→uses",
+        "SCC-WF-0010→uses",
+        "SCC-WF-0011→uses",
+        "SCC-WF-0014→uses",
+        "SCC-WF-0015→uses",
+        "SCC-WF-0018→uses",
+        "SCC-WF-0020→uses"
+      ]
+    },
+    "SCC-SKILL-0040": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0053"
+      ],
+      "in": [
+        "SCC-AGENT-0002→uses",
+        "SCC-DOC-0006→governs",
+        "SCC-DOC-0011→governs",
+        "SCC-DOC-0030→governs",
+        "SCC-WF-0018→uses",
+        "SCC-WF-0020→uses"
+      ]
+    },
+    "SCC-SKILL-0041": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0053"
+      ],
+      "in": [
+        "SCC-AGENT-0001→uses",
+        "SCC-AGENT-0002→uses",
+        "SCC-AGENT-0013→uses",
+        "SCC-DOC-0015→governs",
+        "SCC-DOC-0019→governs",
+        "SCC-DOC-0030→governs",
+        "SCC-WF-0009→uses",
+        "SCC-WF-0011→uses"
+      ]
+    },
+    "SCC-SKILL-0042": {
+      "type": "Skill",
+      "out": [
+        "uses→SCC-CAP-0053"
+      ],
+      "in": [
+        "SCC-AGENT-0002→uses",
+        "SCC-AGENT-0004→uses",
+        "SCC-AGENT-0005→uses",
+        "SCC-AGENT-0013→uses",
+        "SCC-DOC-0015→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0030→governs",
+        "SCC-WF-0009→uses",
+        "SCC-WF-0012→uses",
+        "SCC-WF-0013→uses",
+        "SCC-WF-0014→uses"
+      ]
+    },
+    "SCC-WF-0001": {
+      "type": "Workflow",
+      "out": [
+        "uses→SCC-CAP-0038",
+        "uses→SCC-CAP-0039",
+        "uses→SCC-SKILL-0002",
+        "uses→SCC-SKILL-0006",
+        "uses→SCC-SKILL-0010",
+        "uses→SCC-SKILL-0011",
+        "uses→SCC-SKILL-0016",
+        "uses→SCC-SKILL-0021",
+        "uses→SCC-SKILL-0026",
+        "uses→SCC-SKILL-0028",
+        "uses→SCC-SKILL-0030"
+      ],
+      "in": [
+        "SCC-AGENT-0006→orchestrates",
+        "SCC-AGENT-0007→orchestrates",
+        "SCC-AGENT-0008→orchestrates",
+        "SCC-AGENT-0009→orchestrates",
+        "SCC-AGENT-0010→orchestrates",
+        "SCC-AGENT-0018→orchestrates",
+        "SCC-DOC-0002→governs",
+        "SCC-DOC-0003→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0028→governs"
+      ]
+    },
+    "SCC-WF-0002": {
+      "type": "Workflow",
+      "out": [
+        "uses→SCC-CAP-0029",
+        "uses→SCC-CAP-0032",
+        "uses→SCC-CAP-0033",
+        "uses→SCC-CAP-0034",
+        "uses→SCC-SKILL-0020",
+        "uses→SCC-SKILL-0021",
+        "uses→SCC-SKILL-0023"
+      ],
+      "in": [
+        "SCC-AGENT-0008→orchestrates",
+        "SCC-AGENT-0009→orchestrates",
+        "SCC-AGENT-0010→orchestrates",
+        "SCC-AGENT-0018→orchestrates",
+        "SCC-AGENT-0019→orchestrates",
+        "SCC-DOC-0007→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0029→governs"
+      ]
+    },
+    "SCC-WF-0003": {
+      "type": "Workflow",
+      "out": [
+        "uses→SCC-CAP-0028",
+        "uses→SCC-CAP-0035",
+        "uses→SCC-CAP-0036",
+        "uses→SCC-CAP-0037",
+        "uses→SCC-SKILL-0019",
+        "uses→SCC-SKILL-0024",
+        "uses→SCC-SKILL-0025",
+        "uses→SCC-SKILL-0030"
+      ],
+      "in": [
+        "SCC-AGENT-0009→orchestrates",
+        "SCC-AGENT-0010→orchestrates",
+        "SCC-AGENT-0018→orchestrates",
+        "SCC-AGENT-0019→orchestrates",
+        "SCC-DOC-0014→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0030→governs"
+      ]
+    },
+    "SCC-WF-0004": {
+      "type": "Workflow",
+      "out": [
+        "uses→SCC-CAP-0049",
+        "uses→SCC-CAP-0051",
+        "uses→SCC-CAP-0052",
+        "uses→SCC-CAP-0053",
+        "uses→SCC-SKILL-0031",
+        "uses→SCC-SKILL-0032",
+        "uses→SCC-SKILL-0038",
+        "uses→SCC-SKILL-0039"
+      ],
+      "in": [
+        "SCC-AGENT-0001→orchestrates",
+        "SCC-AGENT-0004→orchestrates",
+        "SCC-AGENT-0005→orchestrates",
+        "SCC-AGENT-0011→orchestrates",
+        "SCC-AGENT-0012→orchestrates",
+        "SCC-AGENT-0013→orchestrates",
+        "SCC-DOC-0004→governs",
+        "SCC-DOC-0008→governs",
+        "SCC-DOC-0013→governs",
+        "SCC-DOC-0014→governs",
+        "SCC-DOC-0015→governs",
+        "meta_model:RELATIONS.md→references"
+      ]
+    },
+    "SCC-WF-0005": {
+      "type": "Workflow",
+      "out": [
+        "uses→SCC-CAP-0051",
+        "uses→SCC-CAP-0053",
+        "uses→SCC-SKILL-0032",
+        "uses→SCC-SKILL-0038"
+      ],
+      "in": [
+        "SCC-AGENT-0016→orchestrates",
+        "SCC-AGENT-0017→orchestrates",
+        "SCC-DOC-0008→governs",
+        "SCC-DOC-0023→governs",
+        "SCC-DOC-0027→governs"
+      ]
+    },
+    "SCC-WF-0006": {
+      "type": "Workflow",
+      "out": [
+        "uses→SCC-CAP-0049",
+        "uses→SCC-CAP-0052",
+        "uses→SCC-CAP-0053",
+        "uses→SCC-SKILL-0031",
+        "uses→SCC-SKILL-0032",
+        "uses→SCC-SKILL-0038",
+        "uses→SCC-SKILL-0039"
+      ],
+      "in": [
+        "SCC-AGENT-0004→orchestrates",
+        "SCC-AGENT-0011→orchestrates",
+        "SCC-DOC-0004→governs",
+        "SCC-DOC-0010→governs",
+        "SCC-DOC-0028→governs"
+      ]
+    },
+    "SCC-WF-0007": {
+      "type": "Workflow",
+      "out": [
+        "uses→SCC-CAP-0001",
+        "uses→SCC-CAP-0047",
+        "uses→SCC-SKILL-0001",
+        "uses→SCC-SKILL-0031",
+        "uses→SCC-SKILL-0036"
+      ],
+      "in": [
+        "SCC-AGENT-0006→orchestrates",
+        "SCC-AGENT-0011→orchestrates",
+        "SCC-DOC-0018→governs",
+        "SCC-DOC-0022→governs",
+        "SCC-DOC-0026→governs"
+      ]
+    },
+    "SCC-WF-0008": {
+      "type": "Workflow",
+      "out": [
+        "uses→SCC-CAP-0041",
+        "uses→SCC-CAP-0045",
+        "uses→SCC-CAP-0046",
+        "uses→SCC-CAP-0047",
+        "uses→SCC-SKILL-0031",
+        "uses→SCC-SKILL-0033",
+        "uses→SCC-SKILL-0034",
+        "uses→SCC-SKILL-0035",
+        "uses→SCC-SKILL-0037"
+      ],
+      "in": [
+        "SCC-AGENT-0003→orchestrates",
+        "SCC-AGENT-0011→orchestrates",
+        "SCC-DOC-0001→governs",
+        "SCC-DOC-0011→governs",
+        "SCC-DOC-0012→governs",
+        "SCC-DOC-0028→governs",
+        "readiness:SCC_RISKS.md→references"
+      ]
+    },
+    "SCC-WF-0009": {
+      "type": "Workflow",
+      "out": [
+        "uses→SCC-CAP-0053",
+        "uses→SCC-SKILL-0039",
+        "uses→SCC-SKILL-0041",
+        "uses→SCC-SKILL-0042"
+      ],
+      "in": [
+        "SCC-AGENT-0002→orchestrates",
+        "SCC-AGENT-0005→orchestrates",
+        "SCC-AGENT-0013→orchestrates",
+        "SCC-DOC-0013→governs",
+        "SCC-DOC-0015→governs",
+        "SCC-DOC-0030→governs"
+      ]
+    },
+    "SCC-WF-0010": {
+      "type": "Workflow",
+      "out": [
+        "uses→SCC-CAP-0053",
+        "uses→SCC-SKILL-0031",
+        "uses→SCC-SKILL-0039"
+      ],
+      "in": [
+        "SCC-AGENT-0001→orchestrates",
+        "SCC-AGENT-0014→orchestrates",
+        "SCC-DOC-0003→governs",
+        "SCC-DOC-0004→governs",
+        "SCC-DOC-0015→governs",
+        "SCC-DOC-0018→governs"
+      ]
+    },
+    "SCC-WF-0011": {
+      "type": "Workflow",
+      "out": [
+        "uses→SCC-CAP-0053",
+        "uses→SCC-SKILL-0039",
+        "uses→SCC-SKILL-0041"
+      ],
+      "in": [
+        "SCC-AGENT-0002→orchestrates",
+        "SCC-AGENT-0013→orchestrates",
+        "SCC-DOC-0015→governs",
+        "SCC-DOC-0019→governs",
+        "SCC-DOC-0030→governs"
+      ]
+    },
+    "SCC-WF-0012": {
+      "type": "Workflow",
+      "out": [
+        "uses→SCC-CAP-0053",
+        "uses→SCC-SKILL-0042"
+      ],
+      "in": [
+        "SCC-AGENT-0002→orchestrates",
+        "SCC-DOC-0015→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0030→governs"
+      ]
+    },
+    "SCC-WF-0013": {
+      "type": "Workflow",
+      "out": [
+        "uses→SCC-CAP-0053",
+        "uses→SCC-SKILL-0042"
+      ],
+      "in": [
+        "SCC-AGENT-0002→orchestrates",
+        "SCC-DOC-0004→governs",
+        "SCC-DOC-0016→governs",
+        "SCC-DOC-0030→governs"
+      ]
+    },
+    "SCC-WF-0014": {
+      "type": "Workflow",
+      "out": [
+        "uses→SCC-CAP-0053",
+        "uses→SCC-SKILL-0039",
+        "uses→SCC-SKILL-0042"
+      ],
+      "in": [
+        "SCC-AGENT-0002→orchestrates",
+        "SCC-AGENT-0013→orchestrates",
+        "SCC-DOC-0004→governs",
+        "SCC-DOC-0015→governs",
+        "SCC-DOC-0016→governs"
+      ]
+    },
+    "SCC-WF-0015": {
+      "type": "Workflow",
+      "out": [
+        "uses→SCC-CAP-0053",
+        "uses→SCC-SKILL-0039"
+      ],
+      "in": [
+        "SCC-AGENT-0001→orchestrates",
+        "SCC-AGENT-0003→orchestrates",
+        "SCC-DOC-0009→governs",
+        "SCC-DOC-0019→governs"
+      ]
+    },
+    "SCC-WF-0016": {
+      "type": "Workflow",
+      "out": [
+        "uses→SCC-CAP-0051",
+        "uses→SCC-CAP-0052",
+        "uses→SCC-CAP-0053",
+        "uses→SCC-SKILL-0029",
+        "uses→SCC-SKILL-0030",
+        "uses→SCC-SKILL-0031",
+        "uses→SCC-SKILL-0032"
+      ],
+      "in": [
+        "SCC-AGENT-0012→orchestrates",
+        "SCC-AGENT-0014→orchestrates",
+        "SCC-AGENT-0015→orchestrates",
+        "SCC-AGENT-0016→orchestrates",
+        "SCC-DOC-0013→governs",
+        "SCC-DOC-0014→governs",
+        "SCC-DOC-0023→governs",
+        "SCC-DOC-0027→governs",
+        "readiness:SCC_RISKS.md→references"
+      ]
+    },
+    "SCC-WF-0017": {
+      "type": "Workflow",
+      "out": [
+        "uses→SCC-CAP-0052",
+        "uses→SCC-CAP-0053",
+        "uses→SCC-SKILL-0030",
+        "uses→SCC-SKILL-0031",
+        "uses→SCC-SKILL-0038"
+      ],
+      "in": [
+        "SCC-AGENT-0005→orchestrates",
+        "SCC-AGENT-0015→orchestrates",
+        "SCC-AGENT-0017→orchestrates",
+        "SCC-DOC-0010→governs",
+        "SCC-DOC-0017→governs",
+        "SCC-DOC-0028→governs"
+      ]
+    },
+    "SCC-WF-0018": {
+      "type": "Workflow",
+      "out": [
+        "uses→SCC-CAP-0046",
+        "uses→SCC-CAP-0053",
+        "uses→SCC-SKILL-0034",
+        "uses→SCC-SKILL-0038",
+        "uses→SCC-SKILL-0039",
+        "uses→SCC-SKILL-0040"
+      ],
+      "in": [
+        "SCC-AGENT-0001→orchestrates",
+        "SCC-AGENT-0003→orchestrates",
+        "SCC-AGENT-0017→orchestrates",
+        "SCC-DOC-0009→governs",
+        "SCC-DOC-0010→governs",
+        "SCC-DOC-0011→governs",
+        "SCC-DOC-0017→governs"
+      ]
+    },
+    "SCC-WF-0019": {
+      "type": "Workflow",
+      "out": [
+        "uses→SCC-CAP-0051",
+        "uses→SCC-CAP-0052",
+        "uses→SCC-CAP-0053",
+        "uses→SCC-SKILL-0029",
+        "uses→SCC-SKILL-0031",
+        "uses→SCC-SKILL-0032",
+        "uses→SCC-SKILL-0038"
+      ],
+      "in": [
+        "SCC-AGENT-0011→orchestrates",
+        "SCC-AGENT-0012→orchestrates",
+        "SCC-DOC-0014→governs",
+        "SCC-DOC-0028→governs",
+        "SCC-DOC-0030→governs"
+      ]
+    },
+    "SCC-WF-0020": {
+      "type": "Workflow",
+      "out": [
+        "uses→SCC-CAP-0053",
+        "uses→SCC-SKILL-0039",
+        "uses→SCC-SKILL-0040"
+      ],
+      "in": [
+        "SCC-AGENT-0002→orchestrates",
+        "SCC-DOC-0006→governs",
+        "SCC-DOC-0011→governs",
+        "SCC-DOC-0019→governs",
+        "SCC-DOC-0030→governs"
+      ]
+    }
+  }
+}
